@@ -1,0 +1,29 @@
+name: Report a problem
+description: A step is unclear, a rule is wrong, or a form does not fit an order.
+body:
+  - type: markdown
+    attributes:
+      value: This issue will be public. Leave out prices, names and confidential files, and do not attach filled-in forms. 内容会公开，请不要写价格、姓名或保密内容，也不要上传填好的表。
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the problem? / 问题在哪里？
+      options:
+        - Step 1, spec
+        - Step 2, factory check
+        - Step 3, quotes
+        - Step 4, prototype acceptance
+        - Step 5, delivery
+        - Order file
+        - Checklist, sources or customs pages
+        - README or installation
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / 发生了什么？您认为应该怎样？
+      description: Name the condition number or the form line if you can, such as 3.3 or L6. English or Chinese is fine. 请尽量写出条件编号或表格行号，中英文都可以。
+    validations:
+      required: true
