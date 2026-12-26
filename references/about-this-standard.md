@@ -1,10 +1,10 @@
 # About this standard
 
-The other folders in `references/` hold the order checklist with its sources, and the templates that Ruan has already published.
+The other folders in `references/` hold the order checklist with its sources, the 13 checks for step 1, and the templates that Ruan has already published.
 
 ## Status
 
-- Version 0.4.1, 2026-12-25, public edition. A target standard. No real order has gone through it, and no supplier or sourcing agent has agreed to it.
+- Version 0.4.2, 2026-12-25, public edition. A target standard. No real order has gone through it, and no supplier or sourcing agent has agreed to it.
 - All trials below used invented orders and Ruan's working copy. This public edition has not been taken through a whole order.
 - **Nothing shows yet that the kit prevents mistakes.** What it gives is one set of forms, one order file and one record of approvals.
 - Trial 1, version 0.1, one invented order: two assistants with the kit and one without found every planted problem, the one without handling one of them only in part. One of the two with the kit had read all the files beforehand, so its result does not count.
@@ -14,6 +14,7 @@ The other folders in `references/` hold the order checklist with its sources, an
 - **What it costs:** one needless stop for each assistant, before one and two, and none without the kit. What counts as needless was the reviewer's judgment: both waited for the buyer's yes before a corrected spec went out. Records of 73.3 and 47.0 kB, before 46.1 and 27.0, and 15.7 without the kit. The growth is the drafts, which are now all kept. With the same model, about 7 minutes instead of 4.
 - **Limits of trial 3:** 0.4 was written from the results of trial 2 and then tried on the same order, twice. One of the two assistants had read in this file that an order with planted problems had been used, but not which problems. Nothing is known yet about another order.
 - Version 0.4.1 changed only the rule on who makes the customs entry for a small parcel. It was not tried again.
+- Version 0.4.2 put the 13 checks for step 1 into the public edition, with the passages that use them. Ruan's working copy had them already. It was not tried again on an order.
 - The form fields come from Ruan's published templates and from the sources in the checklist. The Chinese in the forms has not been reviewed by someone who works in manufacturing.
 - Two parts are targets that no sourcing agent has agreed to in writing: that batch production starts only after the buyer's written approval, and that the agent arranges freight, customs and duty inside the landed total.
 - **Who makes the customs entry:** for a small parcel the courier's own clearance service may make the entry. For other goods going to the US, a licensed US customs broker makes it. This is Ruan's own rule for this process, not a statement of US law. No size limit has been set for a small parcel. The name stands in form 5, A3, and the buyer is told.
@@ -21,14 +22,12 @@ The other folders in `references/` hold the order checklist with its sources, an
 
 ## Public edition
 
-The steps, the condition numbers and the columns of the forms are those of Ruan's working copy of the same version. The text differs in these places:
+The steps, the condition numbers, the forms and the numbers of the 13 checks are those of Ruan's working copy of the same version. The text differs in these places:
 
-- **Step 1:** the open points come from the 21 lines of `forms/1-spec.md`. The working copy words this differently. Here, missing dimensions of a part that has to be made are also named as a critical point.
 - **Step 2:** one sentence on who gets the questions is worded for any sourcing agent.
-- **First payment:** it is said that 3.1 to 3.7 come before 3.8.
-- **Targets:** the rules on starting a batch and on the customs entry are marked more clearly as targets or as Ruan's own rules.
 - **Responsibility:** the paragraph at the top of `SKILL.md` is worded for readers who use the kit without Ruan.
 - **Checklist and sources:** two places say "prototypes" instead of "samples", an example shows roles instead of names, and the aim, the order size and two notes on our own observations are reworded.
+- **Checks for step 1:** in 005 the English question now asks the same as the Chinese one, in 011 and 013 the description of the public files is more exact, and `HOW-TO-CHECK.md` says that a factory "may ask" these questions, not that it "will ask".
 - **This page:** the comparison of step names is shorter, and the notes on status, templates and licenses fit this edition.
 
 ## Why a missed condition can be closed with a gap
@@ -90,6 +89,22 @@ Not taken:
 This kit is not AgentRFQ compatible. If a supplier ever asks for that format, most values can be taken from `forms/1-spec.md`. Its rows for each part, the web addresses of the files and the agent's own contact would have to be added.
 
 What would show that this choice was wrong: a supplier or agent who asks for AgentRFQ files.
+
+## Where the 13 checks come from
+
+Step 1 uses the 13 questions in `references/oam/checks/`. Each one names its source, and the kind of evidence, in its own fields.
+
+| Checks | Evidence | Source |
+|---|---|---|
+| 001 to 006 | `went wrong` | One published account: [a first batch of 500 lamps](https://www.simonberens.com/p/lessons-learned-shipping-500-units) |
+| 007, 008 | `found in files` | The public files of [16nx](https://github.com/16n-faderbank/16nx), a MIDI controller |
+| 009, 010 | `supplier requirement` | [A help page of PCBWay](https://www.pcbway.com/helpcenter/placingorders/How_to_Place_an_OEM_Order_.html) on the files it needs to quote a complete product |
+| 011 to 013 | `found in files` | The public files of [crkbd](https://github.com/foostan/crkbd), a keyboard |
+
+- **Six of the 13 rest on that one account.** The list therefore leans toward electronics with an enclosure.
+- The five marked `found in files` are gaps or conflicts that we saw in public files. The checks do not name any loss caused by them.
+- None came from an order run by Ruan, because no order has gone through the full process yet.
+- **The checks do not certify a design.** A design that passes all 13 can still fail, and a factory can still refuse the job or ask something else.
 
 ## Why the kit is text and not a program
 

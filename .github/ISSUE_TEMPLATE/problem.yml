@@ -1,5 +1,5 @@
 name: Report a problem
-description: A step is unclear, a rule is wrong, or a form does not fit an order.
+description: A step is unclear, a rule is wrong, a form does not fit an order, or a factory question is missing.
 body:
   - type: markdown
     attributes:
@@ -10,6 +10,7 @@ body:
       label: Where is the problem? / 问题在哪里？
       options:
         - Step 1, spec
+        - The 13 questions before quoting, or one to add / 报价前的 13 个问题，或想补充一个
         - Step 2, factory check
         - Step 3, quotes
         - Step 4, prototype acceptance
@@ -24,6 +25,6 @@ body:
     id: what
     attributes:
       label: What happened, and what did you expect? / 发生了什么？您认为应该怎样？
-      description: Name the condition number or the form line if you can, such as 3.3 or L6. English or Chinese is fine. 请尽量写出条件编号或表格行号，中英文都可以。
+      description: Name the condition number or the form line if you can, such as 3.3 or L6. To add a question, write what the factory asked, for what kind of part, and what settled it. English or Chinese is fine. 请尽量写出条件编号或表格行号。想补充问题，请写工厂问了什么、是哪一类零件、最后怎么定的。中英文都可以。
     validations:
       required: true

@@ -1,13 +1,22 @@
 # Changelog
 
-0.4.1 is the first version published here. Versions 0.1 to 0.4 were working versions and were not published. All five are dated December 25, 2026.
+0.4.1 is the first version published here. Versions 0.1 to 0.4 were working versions and were not published. All six are dated December 25, 2026.
+
+## 0.4.2
+
+- **Step 1 uses 13 checks.** They are questions that a factory may ask before it quotes, in English and Chinese, each with its source. New files: `references/oam/HOW-TO-CHECK.md` and `references/oam/checks/`. Ruan's working copy had them already.
+- **Changed with them:** step 1 and condition 1.3 in `SKILL.md`, and section 4 of `forms/1-spec.md`. That section now lists the numbers of the checks. In 0.4.1 it listed the numbers of the 21 lines. If a version had to be picked to run the checks, the line stays `UNKNOWN`.
+- [About this standard](references/about-this-standard.md#where-the-13-checks-come-from) says where the checks come from. Six of the 13 rest on one published account. They do not certify a design.
+- The list of differences from the working copy no longer names missing dimensions, the first payment and the targets. The two texts are the same there.
+- The problem form has a choice for the 13 questions.
+- This version was not tried again on an order.
 
 ## 0.4.1
 
 - **Customs entry:** for a small parcel the courier's own clearance service may make the entry. For other goods going to the US, a licensed US customs broker makes it. This is Ruan's rule for this process, not a statement of US law. The name is still written down and the buyer is still told. No size limit has been set for a small parcel.
 - **Exception:** a foreign importer of record must use a customs broker from January 5, 2027.
 - This version was not tried again after the change.
-- **Public edition:** some passages differ from the working copy, mainly in step 1 and before the first payment. They are listed in [About this standard](references/about-this-standard.md#public-edition).
+- **Public edition:** some passages differed from the working copy, mainly in step 1 and before the first payment. Those that still differ are listed in [About this standard](references/about-this-standard.md#public-edition).
 
 ## 0.4
 

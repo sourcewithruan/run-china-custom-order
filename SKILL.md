@@ -5,7 +5,7 @@ description: Runs a custom manufacturing order in China through one fixed five-s
 
 # Run a custom order in China
 
-Version 0.4.1, 2026-12-25, public edition. A target standard from Ruan. **No real order has gone through it yet.** It is a common form for an order, not a proven safeguard. Say so when someone asks whether it works. Where this edition differs from Ruan's working copy: `references/about-this-standard.md`, "Public edition".
+Version 0.4.2, 2026-12-25, public edition. A target standard from Ruan. **No real order has gone through it yet.** It is a common form for an order, not a proven safeguard. Say so when someone asks whether it works. Where this edition differs from Ruan's working copy: `references/about-this-standard.md`, "Public edition".
 
 Ruan is responsible for this process, not for product quality, dates or compensation. Those are agreed in writing between the buyer and the party that does the work. Never tell anyone that this kit guarantees them, or that Ruan takes part in an order because this kit is used.
 
@@ -95,11 +95,11 @@ A yes is recorded in the log with the exact words in the original language, the 
 
 **Hands over** one spec sheet, one revision. **Form:** `forms/1-spec.md`.
 
-Fill in the lines, make the list of `C` lines by the rule in the form, and go through all lines once more for open points, as the form says under "Checks". The text for suppliers is `references/public-templates/spec-sheet.md` without sources or private notes. It gives each `C` line with its name, such as `C-height`, so that the supplier can use the name in the answer.
+Fill in the lines, make the list of `C` lines by the rule in the form, and run the checks in `references/oam/HOW-TO-CHECK.md`. The text for suppliers is `references/public-templates/spec-sheet.md` without sources or private notes. It gives each `C` line with its name, such as `C-height`, so that the supplier can use the name in the answer.
 
 - 1.1 One revision and a date. Every file is named with its own revision.
 - 1.2 Every line has a value with its source, is `UNKNOWN`, or is named as left out.
-- 1.3 The lines have been checked for open points. What is missing is on the open list.
+- 1.3 The checks have been run. What is missing is on the open list.
 - 1.4 Files do not contradict each other, or the sheet says which one wins.
 - 1.5 Each critical open point is settled, or every supplier is asked the same thing about it.
 - 1.6 The buyer has approved this revision for sending, after being shown the open points and the `C` lines.

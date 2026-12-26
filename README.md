@@ -8,7 +8,7 @@ One instruction file, six forms and a checklist that take a custom order from sp
 
 ## Status
 
-Version 0.4.1, December 25, 2026. **This is a target standard, not a proven one.**
+Version 0.4.2, December 25, 2026. **This is a target standard, not a proven one.**
 
 - No real order has gone through it.
 - No sourcing agent has agreed to follow it.
@@ -42,6 +42,8 @@ An idea, a drawing, a factory website, prototype readings, a payment request or 
 
 Each step guards an act that cannot be undone: sending the request, ordering, paying, starting a batch, pickup. The act waits until the numbered conditions in [SKILL.md](SKILL.md) are met. An assistant cannot approve for the buyer.
 
+Step 1 goes through [13 questions that a factory may ask before it quotes](references/oam/checks/), each in English and Chinese with its source. An assistant follows [this instruction](references/oam/HOW-TO-CHECK.md) to run them. They [do not certify a design](references/about-this-standard.md#where-the-13-checks-come-from).
+
 The [checklist](references/factory-order-checklist/CHECKLIST.md) covers payments, replies, inspection and shipping, with its [sources](references/factory-order-checklist/references/sources.md). Customs rules were read on December 25, 2026. Open the [official pages](references/factory-order-checklist/references/customs.md) again before you use one. This is not legal, customs or tax advice.
 
 The instructions, the checklist and its sources are in English. The spec sheet and the factory questions for suppliers are in English and Chinese.
@@ -50,7 +52,7 @@ For blank templates and a guide without the process, see the [China Factory RFQ 
 
 ## Report a problem
 
-[Open an issue](../../issues/new/choose) if a step is unclear, a rule is wrong, or a form does not fit your order, in English or Chinese. Issues are public: leave out prices, names and confidential files. Filled-in forms contain all three, so do not attach them.
+[Open an issue](../../issues/new/choose) if a step is unclear, a rule is wrong, or a form does not fit your order, in English or Chinese. Use the same form to add a question that a factory asked you. Issues are public: leave out prices, names and confidential files. Filled-in forms contain all three, so do not attach them.
 
 ## License
 

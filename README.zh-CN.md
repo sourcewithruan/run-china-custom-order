@@ -8,7 +8,7 @@ English: [README.md](README.md)
 
 ## 现状
 
-0.4.1 版，2026 年 12 月 25 日。**这是一份目标标准，还没有得到验证。**
+0.4.2 版，2026 年 12 月 25 日。**这是一份目标标准，还没有得到验证。**
 
 - 还没有一单真实订单走过这套流程。
 - 还没有采购代理答应照做。
@@ -42,6 +42,8 @@ English: [README.md](README.md)
 
 每一步都管着一件收不回来的事：发询价、下单、付款、开始量产、取货。[SKILL.md](SKILL.md) 里编了号的条件满足以后，才做这件事。AI 助手不能替买家同意。
 
+第 1 步会对照[工厂报价前可能问的 13 个问题](references/oam/checks/)，每个问题都有中英文，并附来源。AI 助手怎么查，写在[这份说明（英文）](references/oam/HOW-TO-CHECK.md)里。查完[不等于设计合格（英文）](references/about-this-standard.md#where-the-13-checks-come-from)。
+
 [检查清单](references/factory-order-checklist/CHECKLIST.md)讲付款、回复、检验和发货，并附[来源](references/factory-order-checklist/references/sources.md)。报关规则是 2026 年 12 月 25 日读的，使用前请重新打开[官方网页](references/factory-order-checklist/references/customs.md)。本仓库不构成法律、报关或税务意见。
 
 规程、清单和来源是英文的。发给供应商的规格单和问工厂的问题有中英文。
@@ -50,7 +52,7 @@ English: [README.md](README.md)
 
 ## 报告问题
 
-哪一步不清楚、哪条规则不对、哪张表不合用，请[提交 issue](../../issues/new/choose)，中英文都可以。issue 是公开的，请不要写价格、姓名，也不要放保密文件。填好的表里这些都有，请不要上传。
+哪一步不清楚、哪条规则不对、哪张表不合用，请[提交 issue](../../issues/new/choose)，中英文都可以。工厂问过您别的问题，想补充进来，也用这张表。issue 是公开的，请不要写价格、姓名，也不要放保密文件。填好的表里这些都有，请不要上传。
 
 ## 许可
 

@@ -1,6 +1,6 @@
 ---
 form: quotes
-form_version: "0.4.1"
+form_version: "0.4.2"
 order_id:
 spec_revision:
 quantity:

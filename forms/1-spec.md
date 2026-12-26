@@ -1,6 +1,6 @@
 ---
 form: spec
-form_version: "0.4.1"
+form_version: "0.4.2"
 order_id:
 revision:
 date: YYYY-MM-DD
@@ -52,7 +52,7 @@ Processes this order needs:
 
 ## 4. Checks
 
-| Result | Lines, by number |
+| Result | Checks, by number |
 |---|---|
 | Settled | |
 | Partly settled or missing, with the number of the open point | |
@@ -64,7 +64,7 @@ Processes this order needs:
 |---|---|---|
 | 1.1 One revision, files named | | |
 | 1.2 Every line has value and source | | |
-| 1.3 Lines checked for open points | | |
+| 1.3 Checks run | | |
 | 1.4 No contradiction, or it is said which file wins | | |
 | 1.5 Critical points settled, or asked the same way of all | | |
 | 1.6 Buyer approved, after seeing open points and `C` lines | | log |
@@ -99,10 +99,4 @@ This part is not copied into a filled form.
 
 If two lines would get the same name, both also get the part, as the sheet calls it: `C-hole-top-panel`, `C-hole-bottom-panel`. A name does not change in a later revision, and it is never used for another feature: there only the new line gets the part. An order that began with C1, C2, C3 keeps those.
 
-**Checks.** When the lines are filled in, go through all 21 again with the files open, and put each line number in one row of section 4.
-
-- Settled: the value can be used as it stands, and its source is named.
-- Partly settled or missing: the value is `UNKNOWN`, it covers only some of the parts, or two files give different values. Write both values down. Do not choose one and do not fill in a usual value.
-- Does not apply, or not yet: the line is left out, or it depends on a process that nobody has chosen.
-
-Each partly settled or missing line gets a number in `order.md`, section 5, with the question for the suppliers.
+**Checks.** The list is in `references/oam/checks/`. Write the results here, not in the lists that the instruction there describes. If you had to pick a version to run the checks, the pick is an assumption: the line stays `UNKNOWN`, and the choice goes on the open list.
