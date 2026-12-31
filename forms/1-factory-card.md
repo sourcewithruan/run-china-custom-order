@@ -10,7 +10,7 @@ read_by:
 state: open
 ---
 
-# Factory card
+# Step 1. Spec: factory card
 
 **This card repeats what the company's own website said on the dates shown. It is website text only. Nobody has verified it, and it is not a recommendation.**
 
@@ -71,15 +71,15 @@ Ask before the quote is accepted:
 |---|---|---|
 | | | |
 
-## 6. Leaving this step
+## 6. Factory check
 
 | Condition | Met | Evidence |
 |---|---|---|
-| 2.1 A card for each company that will be asked | | |
-| 2.2 Every field has quote, page and date, or stands in one of the two lists | | |
-| 2.3 Each process the spec needs was looked for | | |
-| 2.4 Questions chosen from the gaps | | |
-| 2.5 Buyer said who may be asked | | log |
+| 1.7 A card for each company that will be asked | | |
+| 1.8 Every field has quote, page and date, or stands in one of the two lists | | |
+| 1.9 Each process the spec needs was looked for | | |
+| 1.10 Questions chosen from the gaps | | |
+| 1.11 Buyer said who may be asked | | log |
 
 ---
 
@@ -87,9 +87,9 @@ Ask before the quote is accepted:
 
 This part is the definition. It is not copied into a finished card. A person, an assistant or a program can follow it.
 
-**Who gets a card.** Only a company that may be asked in this order, or one for which the buyer wants a card. If the buyer wants it only for later, sections 5 and 6 are left out. One card is one company, made for one order. A company that has already quoted and has no website needs none: form 3 holds what it wrote. Do not turn cards into a list of companies to hand out. 2.1 and 2.5 are about all cards together: write them on the first card and `see first card` on the others.
+**Who gets a card.** Only a company that may be asked in this order, or one for which the buyer wants a card. If the buyer wants it only for later, sections 5 and 6 are left out. One card is one company, made for one order. A company that has already quoted and has no website needs none: form 2 holds what it wrote. Do not turn cards into a list of companies to hand out. 1.7 and 1.11 are about all cards together: write them on the first card and `see first card` on the others.
 
-**No website: the short card.** Set `website: none` if somebody has looked and found none, and `website: NOT CHECKED` if nobody has looked. Correct it when an address turns up. Leave out the two bold lines and sections 1 to 4, and write this instead. Section 5 stays. In section 6, 2.2 and 2.3 are left out.
+**No website: the short card.** Set `website: none` if somebody has looked and found none, and `website: NOT CHECKED` if nobody has looked. Correct it when an address turns up. Leave out the two bold lines and sections 1 to 4, and write this instead. Section 5 stays. In section 6, 1.8 and 1.9 are left out.
 
 ```text
 No website, according to: (the company, or a search, with date). Or: Website NOT CHECKED
@@ -137,7 +137,7 @@ One row for each of the 12 points that it has written about. Ask about the other
 | F16 | The certificate named, with its number if shown. It is always a claim. Never write "certified" | "Following ISO 9001" or 按 ISO 9001 管理, without saying that it has the certificate |
 | F20 | The address of the contact page as the value. The quote is the page heading | Names and private phone numbers of people |
 
-**Section 3.** One row for each process that form 1 names. The result is `STATED`, `NOT STATED` or `NOT CHECKED`.
+**Section 3.** One row for each process that `1-spec.md` names. The result is `STATED`, `NOT STATED` or `NOT CHECKED`.
 
 **Section 4.** Each of the 12 points stands in one of the three lists, by its ID. `STATED` needs a filled row in section 2 that answers the whole point, as in the table. If the row answers only a part, the result is `NOT STATED`. If a field behind the point is `NOT CHECKED` and nothing else answers it, the result is `NOT CHECKED`.
 

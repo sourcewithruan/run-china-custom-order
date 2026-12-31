@@ -1,6 +1,6 @@
 ---
 form: delivery
-form_version: "0.4.2"
+form_version: "0.5"
 order_id:
 spec_revision:
 shipment: 1
@@ -48,10 +48,10 @@ contents: prototype
 
 | Condition | Met | Evidence |
 |---|---|---|
-| 5.1 What ships is what was approved | | |
+| 5.1 What ships is what was approved. For a batch, the inspection in 4.2 matches this shipment | | |
 | 5.2 Packing list, invoice and boxes agree, photos exist | | |
 | 5.3 True invoice, same value on the label, importer and entry named, origin mark, special papers | | |
-| 5.4 Balance only after acceptance, money stops clear again | | log |
+| 5.4 Balance only after the buyer accepts the prototype (3.5) in writing and, for a batch, also accepts the inspection (4.2) in writing. Money stops clear again | | log |
 | 5.5 Buyer released the goods, after seeing 5.1 to 5.3 | | log |
 | 5.6 Dates and tracking number | | `order.md`, section 7 |
 | 5.7 Arrival checked, faults reported in time | | |

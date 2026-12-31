@@ -1,6 +1,6 @@
 # run-china-custom-order: a five-step process for custom manufacturing orders in China
 
-One instruction file, six forms and a checklist that take a custom order from spec to delivery. An AI assistant reads the instructions, fills in the forms, and names what is missing before the next step. The forms also work without an assistant.
+One instruction file, seven forms and a checklist that take a custom order from spec to delivery. An AI assistant reads the instructions, fills in the forms, and names what is missing before the next step. The forms also work without an assistant.
 
 **For:** people who order about 1 to 1,000 custom parts or products from China, sourcing agents, and the AI assistants of both. Not for buying finished consumer goods.
 
@@ -8,11 +8,11 @@ One instruction file, six forms and a checklist that take a custom order from sp
 
 ## Status
 
-Version 0.4.2, December 25, 2026. **This is a target standard, not a proven one.**
+Version 0.5, December 31, 2026. **This is a target standard, not a proven one.**
 
 - No real order has gone through it.
 - No sourcing agent has agreed to follow it.
-- It has been tried only on invented orders. Assistants without it found the same planted problems, so nothing shows yet that it prevents mistakes. [Trial results and limits](references/about-this-standard.md#status)
+- Version 0.5 introduces Production as a separate step. No order, real or simulated, has been run through this version. Earlier trials used invented orders. Assistants without it found the same planted problems, so nothing shows yet that it prevents mistakes. [Trial results and limits](references/about-this-standard.md#status)
 - The Chinese in the forms has not been reviewed by someone who works in manufacturing.
 - [Ruan](https://sourcewithruan.com/) publishes this process and is responsible for the process, not for product quality, dates or compensation. This repository is not an offer of service.
 
@@ -32,10 +32,10 @@ An idea, a drawing, a factory website, prototype readings, a payment request or 
 
 | Step | Hands over | The buyer decides | Form |
 |---|---|---|---|
-| 1 Spec | One spec sheet, one revision, with the open points listed | Whether this revision may be sent | [1-spec](forms/1-spec.md) |
-| 2 Factory check | One card for each company: what its website states, what it does not, what to ask | Who may be asked | [2-factory-card](forms/2-factory-card.md) |
-| 3 Quotes | Quotes itemized to one landed total, unknown costs on their own lines | Which quote to accept | [3-quotes](forms/3-quotes.md) |
-| 4 Prototype acceptance | Every line judged pass, fail or open, with the reading and the tool | Whether the prototype is accepted, in writing | [4-prototype](forms/4-prototype.md) |
+| 1 Spec | One spec sheet, one revision, with the open points listed, and one card for each company that may be asked | Whether this revision may be sent, and who may be asked | [1-spec](forms/1-spec.md), [1-factory-card](forms/1-factory-card.md) |
+| 2 Quote | Quotes itemized to one landed total, unknown costs on their own lines | Which quote to accept | [2-quotes](forms/2-quotes.md) |
+| 3 Prototype approval | Every line judged pass, fail or open, with the reading and the tool | Whether the prototype is accepted, in writing | [3-prototype](forms/3-prototype.md) |
+| 4 Production | The basis for starting production and the batch inspection results | Whether the batch inspection is accepted, in writing | [4-production](forms/4-production.md) |
 | 5 Delivery | Shipping papers, dates and the final cost | Whether the goods may leave, and that they were received | [5-delivery](forms/5-delivery.md) |
 
 [order.md](forms/order.md) records the state of all five steps, the revision in force and every approval.

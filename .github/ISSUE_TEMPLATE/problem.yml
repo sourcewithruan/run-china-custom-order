@@ -9,12 +9,13 @@ body:
     attributes:
       label: Where is the problem? / 问题在哪里？
       options:
-        - Step 1, spec
+        - Step 1, Spec
         - The 13 questions before quoting, or one to add / 报价前的 13 个问题，或想补充一个
-        - Step 2, factory check
-        - Step 3, quotes
-        - Step 4, prototype acceptance
-        - Step 5, delivery
+        - Step 1, Spec (factory check)
+        - Step 2, Quote
+        - Step 3, Prototype approval
+        - Step 4, Production
+        - Step 5, Delivery
         - Order file
         - Checklist, sources or customs pages
         - README or installation
@@ -25,6 +26,6 @@ body:
     id: what
     attributes:
       label: What happened, and what did you expect? / 发生了什么？您认为应该怎样？
-      description: Name the condition number or the form line if you can, such as 3.3 or L6. To add a question, write what the factory asked, for what kind of part, and what settled it. English or Chinese is fine. 请尽量写出条件编号或表格行号。想补充问题，请写工厂问了什么、是哪一类零件、最后怎么定的。中英文都可以。
+      description: Name the condition number or the form line if you can, such as 2.3 or L6. To add a question, write what the factory asked, for what kind of part, and what settled it. English or Chinese is fine. 请尽量写出条件编号或表格行号。想补充问题，请写工厂问了什么、是哪一类零件、最后怎么定的。中英文都可以。
     validations:
       required: true

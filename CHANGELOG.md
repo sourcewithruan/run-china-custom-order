@@ -2,6 +2,14 @@
 
 0.4.1 is the first version published here. Versions 0.1 to 0.4 were working versions and were not published. All six are dated December 25, 2026.
 
+## 0.5
+
+2026-12-31
+
+- Spec now includes the factory check. Quote and Prototype approval move to steps 2 and 3. Delivery stays at step 5.
+- Version 0.5 introduces Production as a separate step. No order, real or simulated, has been run through this version. The new [production form](forms/4-production.md) records the existing start condition (4.1) and batch inspection (4.2), bringing the total to seven forms.
+- Conditions have been renumbered. Buyer approvals and release conditions are unchanged. Written acceptance of the batch inspection still falls under 5.4, and release for pickup under 5.5.
+
 ## 0.4.2
 
 - **Step 1 uses 13 checks.** They are questions that a factory may ask before it quotes, in English and Chinese, each with its source. New files: `references/oam/HOW-TO-CHECK.md` and `references/oam/checks/`. Ruan's working copy had them already.

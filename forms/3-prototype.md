@@ -1,13 +1,13 @@
 ---
 form: prototype
-form_version: "0.4.2"
+form_version: "0.5"
 order_id:
 applies_to: prototype
 ---
 
-# Step 4. Prototype acceptance
+# Step 3. Prototype approval
 
-What is required stands in form 1, section 3.
+What is required stands in `1-spec.md`, section 3.
 
 ## 1. Agreed before it is made
 
@@ -42,12 +42,12 @@ What is required stands in form 1, section 3.
 
 | Condition | Met | Evidence |
 |---|---|---|
-| 4.1 Pieces marked, with maker, method, revision | | |
-| 4.2 Every line judged | | |
-| 4.3 No `C` line failed, or the fault accepted by name | | |
-| 4.4 Other failed and all open lines shown before 4.5 | | |
-| 4.5 Buyer confirmed in writing | | log |
-| 4.6 What the approval covers is written | | |
+| 3.1 Pieces marked, with maker, method, revision | | |
+| 3.2 Every line judged | | |
+| 3.3 No `C` line failed, or the fault accepted by name | | |
+| 3.4 Other failed and all open lines shown before 3.5 | | |
+| 3.5 Buyer confirmed in writing | | log |
+| 3.6 What the approval covers is written | | |
 
 ---
 
@@ -57,7 +57,7 @@ This part is not copied into a filled form.
 
 **One form for all rounds.** For a new round, copy section 2 below the last one and change the number. Never change an older round. A round begins when a piece was made, repaired or altered. Only the lines that were measured again get a row. For the rest write one row: `all others: as round 1`. This is allowed only for a line that the repair or the change cannot have touched. Fit, assembly and function are always judged again.
 
-For the inspection of a batch, use a second copy with `applies_to: batch`.
+Use `forms/4-production.md` to record the start of production and the inspection of each batch.
 
 **Rows.** One row for each `C` line and round. Pieces, parts and equal features share it: how many were measured out of how many, then the lowest and the highest reading: `16 of 16: 6.12 to 6.17 mm`. **Only a feature that is `FAIL` or `OPEN` gets a row of its own,** named by its place: `C-hole, J7`. The shared row then covers the others. The single readings stay in the report.
 
