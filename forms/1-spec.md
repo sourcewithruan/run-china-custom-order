@@ -1,13 +1,13 @@
 ---
 form: spec
-form_version: "0.4.2"
+form_version: "0.5"
 order_id:
 revision:
 date: YYYY-MM-DD
 replaces:
 ---
 
-# Step 1. Spec sheet
+# Step 1. Spec: spec sheet
 
 ## 1. Lines
 
@@ -58,7 +58,7 @@ Processes this order needs:
 | Partly settled or missing, with the number of the open point | |
 | Does not apply, or not yet | |
 
-## 5. Leaving this step
+## 5. Spec sheet checks
 
 | Condition | Met | Evidence |
 |---|---|---|
@@ -88,7 +88,7 @@ This part is not copied into a filled form.
 3. Each safety or legal requirement that the sheet names, such as a protected mains part.
 4. Each further point that the buyer calls critical, or without which the buyer says it does not work.
 
-**Critical lines: how many rows.** One value is one row. The same value on several parts, or on several equal features, is still one row: "screw holes, both panels, 8 each". Whatever can fail by itself has its own row: length and width, size and polarity of a connector, marks on visible faces and marks on hidden ones. Material, color, grade and firmware version without a limit are not `C` lines. They are judged as `A` lines in form 4. On a part that gets a coating, write `before coating` or `after coating` in the feature.
+**Critical lines: how many rows.** One value is one row. The same value on several parts, or on several equal features, is still one row: "screw holes, both panels, 8 each". Whatever can fail by itself has its own row: length and width, size and polarity of a connector, marks on visible faces and marks on hidden ones. Material, color, grade and firmware version without a limit are not `C` lines. They are judged as `A` lines in form 3. On a part that gets a coating, write `before coating` or `after coating` in the feature.
 
 **Critical lines: names.** The ID is `C-` and one of these words, if one fits. Otherwise take one plain word from the sheet.
 

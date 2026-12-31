@@ -1,6 +1,6 @@
 ---
 form: quotes
-form_version: "0.4.2"
+form_version: "0.5"
 order_id:
 spec_revision:
 quantity:
@@ -8,7 +8,7 @@ compare_currency:
 exchange_rate:
 ---
 
-# Step 3. Quotes
+# Step 2. Quote
 
 ## 1. Terms
 
@@ -66,14 +66,14 @@ Full Chinese name and address of the payee:
 
 | Condition | Met | Evidence |
 |---|---|---|
-| 3.1 Same revision and quantity | | |
-| 3.2 Every cost line has an entry | | |
-| 3.3 Lines answered, `C` values written back, no critical point open | | log |
-| 3.4 Trade term, importer, entry, higher duty | | form 5, part A |
-| 3.5 One responsible company, each job named | | |
-| 3.6 Judging and failure terms agreed | | form 4, section 1 |
-| 3.7 Buyer chose, supplier confirmed | | log |
-| 3.8 Money stops clear | | log |
+| 2.1 Same revision and quantity | | |
+| 2.2 Every cost line has an entry | | |
+| 2.3 Lines answered, `C` values written back, no critical point open | | log |
+| 2.4 Trade term, importer, entry, higher duty | | form 5, part A |
+| 2.5 One responsible company, each job named | | |
+| 2.6 Judging and failure terms agreed | | form 3, section 1 |
+| 2.7 Buyer chose, supplier confirmed | | log |
+| 2.8 Money stops clear | | log |
 
 ---
 

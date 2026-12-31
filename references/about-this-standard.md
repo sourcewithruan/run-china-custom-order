@@ -4,7 +4,7 @@ The other folders in `references/` hold the order checklist with its sources, th
 
 ## Status
 
-- Version 0.4.2, 2026-12-25, public edition. A target standard. No real order has gone through it, and no supplier or sourcing agent has agreed to it.
+- Version 0.5, 2026-12-31, public edition. A target standard. No real order has gone through it, and no supplier or sourcing agent has agreed to it.
 - All trials below used invented orders and Ruan's working copy. This public edition has not been taken through a whole order.
 - **Nothing shows yet that the kit prevents mistakes.** What it gives is one set of forms, one order file and one record of approvals.
 - Trial 1, version 0.1, one invented order: two assistants with the kit and one without found every planted problem, the one without handling one of them only in part. One of the two with the kit had read all the files beforehand, so its result does not count.
@@ -15,6 +15,7 @@ The other folders in `references/` hold the order checklist with its sources, th
 - **Limits of trial 3:** 0.4 was written from the results of trial 2 and then tried on the same order, twice. One of the two assistants had read in this file that an order with planted problems had been used, but not which problems. Nothing is known yet about another order.
 - Version 0.4.1 changed only the rule on who makes the customs entry for a small parcel. It was not tried again.
 - Version 0.4.2 put the 13 checks for step 1 into the public edition, with the passages that use them. Ruan's working copy had them already. It was not tried again on an order.
+- Version 0.5 introduces Production as a separate step. No order, real or simulated, has been run through this version.
 - The form fields come from Ruan's published templates and from the sources in the checklist. The Chinese in the forms has not been reviewed by someone who works in manufacturing.
 - Two parts are targets that no sourcing agent has agreed to in writing: that batch production starts only after the buyer's written approval, and that the agent arranges freight, customs and duty inside the landed total.
 - **Who makes the customs entry:** for a small parcel the courier's own clearance service may make the entry. For other goods going to the US, a licensed US customs broker makes it. This is Ruan's own rule for this process, not a statement of US law. No size limit has been set for a small parcel. The name stands in form 5, A3, and the buyer is told.
@@ -24,9 +25,9 @@ The other folders in `references/` hold the order checklist with its sources, th
 
 The steps, the condition numbers, the forms and the numbers of the 13 checks are those of Ruan's working copy of the same version. The text differs in these places:
 
-- **Step 2:** one sentence on who gets the questions is worded for any sourcing agent.
+- **Step 1, factory check:** one sentence on who gets the questions is worded for any sourcing agent.
 - **Responsibility:** the paragraph at the top of `SKILL.md` is worded for readers who use the kit without Ruan.
-- **Checklist and sources:** two places say "prototypes" instead of "samples", an example shows roles instead of names, and the aim, the order size and two notes on our own observations are reworded.
+- **Checklist and sources:** the example identifies people by role. The wording also differs for the aim, order size and two observations of our own.
 - **Checks for step 1:** in 005 the English question now asks the same as the Chinese one, in 011 and 013 the description of the public files is more exact, and `HOW-TO-CHECK.md` says that a factory "may ask" these questions, not that it "will ask".
 - **This page:** the comparison of step names is shorter, and the notes on status, templates and licenses fit this edition.
 
@@ -40,15 +41,15 @@ What would show that the rule is wrong: orders in which an open gap was forgotte
 
 ## One process, several names
 
-This kit does not add a new scheme. It uses the five steps of Open Agent Manufacturing (OAM), the process Ruan has published.
+This kit groups the work differently from the published Open Agent Manufacturing (OAM) process. Step 1 covers both the spec sheet and the factory check. Production has its own step.
 
 | This kit | OAM as published |
 |---|---|
-| 1 Spec | 1 Spec |
-| 2 Factory check | 2 Factories |
-| 3 Quotes | 3 Quotes |
-| 4 Prototype acceptance | 4 Sample |
-| Condition 4.5, the gate to a batch | Not a separate step |
+| 1 Spec (spec sheet) | 1 Spec |
+| 1 Spec (factory check) | 2 Factories |
+| 2 Quote | 3 Quotes |
+| 3 Prototype approval | 4 Sample |
+| 4 Production | Not a separate step |
 | 5 Delivery | 5 Delivery |
 
 Published page: [What is Open Agent Manufacturing?](https://github.com/sourcewithruan/china-factory-rfq-kit/blob/main/guides/open-agent-manufacturing.md)
@@ -57,16 +58,17 @@ Differences in wording:
 
 - The published pages say "sample". This kit says "prototype". The meaning is the same.
 - The published acceptance list says `HOLD` where this kit says `OPEN`.
-- The published step 2 uses the factory record: who does each job and who gets paid. That is usually known only with the quote. So this kit puts the factory card, website text only, in step 2, and asks who does each job in step 3 before the buyer accepts. Orders above 20 units use the factory record for it.
+- The published step 2 uses the factory record: who does each job and who gets paid. That is usually known only with the quote. So this kit puts the factory card, website text only, in step 1, and asks who does each job in step 2 before the buyer accepts. Orders above 20 units use the factory record for it.
 
 ## Which form continues which template
 
 | Form | Continues | Added |
 |---|---|---|
 | `forms/1-spec.md` | The 21 lines of the public spec sheet, same numbers | Source, critical lines with fixed names, check results |
-| `forms/2-factory-card.md` | Ruan's own list of fields, not published separately | Word-for-word quote with page and date for each value, gaps, questions |
-| `forms/3-quotes.md` | The cost columns of the public quote comparison | One column for each company, a rule for combined amounts, customs entry, payment fee, who does each job, later price changes |
-| `forms/4-prototype.md` | The public acceptance list | Rounds in one form, piece marks, who measured, `C` lines as the critical ones, what the approval covers |
+| `forms/1-factory-card.md` | Ruan's own list of fields, not published separately | Word-for-word quote with page and date for each value, gaps, questions |
+| `forms/2-quotes.md` | The cost columns of the public quote comparison | One column for each company, a rule for combined amounts, customs entry, payment fee, who does each job, later price changes |
+| `forms/3-prototype.md` | The public acceptance list | Rounds in one form, piece marks, who measured, `C` lines as the critical ones, what the approval covers |
+| `forms/4-production.md` | The batch inspection fields previously shared with the prototype form | Basis for starting production, start date, batch ID, batch size and number inspected |
 | `forms/5-delivery.md` | The public delivery record, shortened and numbered A1 to A7 | Papers, special papers, balance and release, final cost next to the accepted total |
 | `forms/order.md` | The working table of the checklist | The state of all five steps |
 

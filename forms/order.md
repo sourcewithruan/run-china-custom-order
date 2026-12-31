@@ -1,6 +1,6 @@
 ---
 form: order
-form_version: "0.4.2"
+form_version: "0.5"
 order_id:
 product:
 size: small
@@ -31,9 +31,9 @@ newest_message_read: YYYY-MM-DD
 | Step | State | Revision | Cleared on | Approval | Still open, or gap |
 |---|---|---|---|---|---|
 | 1 Spec | open | | | log | |
-| 2 Factory check | not started | | | log | |
-| 3 Quotes | not started | | | log | |
-| 4 Prototype acceptance | not started | | | log | |
+| 2 Quote | not started | | | log | |
+| 3 Prototype approval | not started | | | log | |
+| 4 Production | not started | | | | |
 | 5 Delivery | not started | | | log | |
 
 ## 4. Revisions
@@ -78,7 +78,7 @@ Read the order file first, update it last. It is private.
 
 **Front matter.** `order_id`: the date of the buyer's first message and the short name the buyer uses for the product, in lower case, such as `2027-01-31-desk-lamp`. `size`: `small` for 1 to 20 finished units, otherwise `full`. `revision_in_force`: `none` until the buyer has approved one. `current_step`: the lowest step that is `open` or `reopened`, and `finished` when there is none.
 
-**States.** `not started`, `open`, `cleared`, `cleared with gap`, `reopened`, `not needed`. A gap is written with its condition: `4.4: C-weight not shown before the approval, open point 7`.
+**States.** `not started`, `open`, `cleared`, `cleared with gap`, `reopened`, `not needed`. A gap is written with its condition: `3.4: C-weight not shown before the approval, open point 7`. If the prototype is the whole order, mark step 4 `not needed`.
 
 **Open points.** One list for all steps. Numbers are never used twice. `Critical` is `no`, or `yes` with one word: `C line`, `payee`, `law`, `safety`, `cost`. A settled point stays in the list with `log` and the number, or the date. Do not list what was asked and answered on the same day.
 
